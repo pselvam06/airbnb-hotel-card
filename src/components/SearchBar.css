@@ -1,0 +1,17 @@
+
+
+.search-bar {
+  max-width: 900px;
+  margin: 0 auto;
+  transition: all 0.3s ease;
+ 
+}
+
+.search-bar input:focus {
+  box-shadow: none;
+  outline: none;
+}
+
+.search-bar:hover {
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+}
